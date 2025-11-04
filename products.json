@@ -1,0 +1,276 @@
+[
+  {
+    "id": 1,
+    "name": "shokolad",
+    "price": 850,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 2,
+    "name": "shokolad",
+    "price": 950,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 3,
+    "name": "shokolad",
+    "price": 999,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 4,
+    "name": "shokolad",
+    "price": 720,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 5,
+    "name": "shokolad",
+    "price": 400,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 6,
+    "name": "vanilli muzqaymoq",
+    "price": 280,
+    "category": "vanilli muzqaymoq",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 7,
+    "name": "vanilli muzqaymoq",
+    "price": 500,
+    "category": "vanilli muzqaymoq",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 8,
+    "name": "shokoladli muzqaymoq",
+    "price": 70,
+    "category": "ice cream",
+    "image": "https://zira.uz/wp-content/uploads/2020/05/shokoladnoe-morozhenoe-craffers-4.jpg"
+  },
+  {
+    "id": 9,
+    "name": "ice cream 1",
+    "price": 90,
+    "category": "ice cream",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYD3fzBdT3VpyUzJp0gBJMdH3-pco5VZ7Qg&s"
+  },
+  {
+    "id": 10,
+    "name": "ice cream 1",
+    "price": 110,
+    "category": "ice cream",
+    "image": "data:image/jpeg;base64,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"
+  },  
+  {
+    "id": 11,
+    "name": "shokolad",
+    "price": 850,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 12,
+    "name": "shokolad",
+    "price": 950,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 13,
+    "name": "shokolad",
+    "price": 999,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 14,
+    "name": "shokolad",
+    "price": 720,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 15,
+    "name": "shokolad",
+    "price": 400,
+    "category": "shokolad",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 16,
+    "name": "vanilli muzqaymoq",
+    "price": 280,
+    "category": "vanilli muzqaymoq",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 17,
+    "name": "vanilli muzqaymoq",
+    "price": 500,
+    "category": "vanilli muzqaymoq",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 18,
+    "name": "shokoladli muzqaymoq",
+    "price": 70,
+    "category": "ice cream",
+    "image": "https://zira.uz/wp-content/uploads/2020/05/shokoladnoe-morozhenoe-craffers-4.jpg"
+  },
+  {
+    "id": 19,
+    "name": "ice cream 1",
+    "price": 90,
+    "category": "ice cream",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6vnM2cIFeqh6ji6yBGgXKLqcaBeO0KxY1SQ&s"
+  },
+
+{
+    "id": 19,
+    "name": "ice cream 1",
+    "price": 90,
+    "category": "ice cream",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6vnM2cIFeqh6ji6yBGgXKLqcaBeO0KxY1SQ&s"
+  },
+   {
+    "id": 21,
+    "name": "shokolad",
+    "price": 850,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 22,
+    "name": "shokolad",
+    "price": 950,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 3,
+    "name": "shokolad",
+    "price": 999,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 4,
+    "name": "shokolad",
+    "price": 720,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 5,
+    "name": "shokolad",
+    "price": 400,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 6,
+    "name": "vanilli muzqaymoq",
+    "price": 280,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 7,
+    "name": "vanilli muzqaymoq",
+    "price": 500,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 8,
+    "name": "shokoladli muzqaymoq",
+    "price": 70,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://zira.uz/wp-content/uploads/2020/05/shokoladnoe-morozhenoe-craffers-4.jpg"
+  },
+  {
+    "id": 9,
+    "name": "ice cream 1",
+    "price": 90,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYD3fzBdT3VpyUzJp0gBJMdH3-pco5VZ7Qg&s"
+  },
+  {
+    "id": 10,
+    "name": "ice cream 1",
+    "price": 110,
+    "category": "Barcha Mahsulotlar",
+    "image": "data:image/jpeg;base64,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"
+  },  
+  {
+    "id": 11,
+    "name": "shokolad",
+    "price": 850,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 12,
+    "name": "shokolad",
+    "price": 950,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 13,
+    "name": "shokolad",
+    "price": 999,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 14,
+    "name": "shokolad",
+    "price": 720,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 15,
+    "name": "shokolad",
+    "price": 400,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCOCmXmkGIl8jsRNhSQLIAFMvXr1EUFHjyg&s"
+  },
+  {
+    "id": 16,
+    "name": "vanilli muzqaymoq",
+    "price": 280,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 17,
+    "name": "vanilli muzqaymoq",
+    "price": 500,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs7iIPgfRvc5ECAwfVxbn2bBP1sNud5lD6WQ&s"
+  },
+  {
+    "id": 18,
+    "name": "shokoladli muzqaymoq",
+    "price": 70,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://zira.uz/wp-content/uploads/2020/05/shokoladnoe-morozhenoe-craffers-4.jpg"
+  },
+  {
+    "id": 19,
+    "name": "ice cream 1",
+    "price": 90,
+    "category": "Barcha Mahsulotlar",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6vnM2cIFeqh6ji6yBGgXKLqcaBeO0KxY1SQ&s"
+  }
+]

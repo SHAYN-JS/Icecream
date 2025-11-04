@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="uz">
+    <head>
+        <!-- Sahifa sarlavhasi va meta teglari -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Ice Cream Store</title>
+        <!-- CSS faylini bog'lash -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- Yuqori panel: Brend va boshqaruv elementlari -->
+        <header class="topbar">
+            <div class="brand">
+                <img id="site-logo" src="https://marketplace.canva.com/EAGLqT30fTk/3/0/1600w/canva-pink-and-blue-circle-ice-cream-logo-XWRHjY4QPf4.jpg" alt="logo" />
+                <div class="title" onclick="window.location.href='index.html'">Ice Cream Store</div>
+            </div>
+
+            <div class="controls">
+                <input id="search-input" type="search" placeholder="Qidirish — masalan: shokolad, ice cream..." />
+                <button id="search-btn">Qidir</button>
+                <button id="cart-btn">Savatcha (<span id="cart-count">0</span>)</button>
+                <button id="register-btn">Register</button>
+            </div>
+        </header>
+
+        <!-- Asosiy kontent: Bo'limlar -->
+        <main class="container">
+            <!-- Bosh sahifa bo'limi -->
+            <section id="home">
+                <h2>Xush kelibsiz!</h2>
+                <p>Bizning Ice Cream Store'ga xush kelibsiz! Eng mazali muzqaymoqlar va shokoladlar bu yerda.</p>
+                <button id="explore-btn" onclick="showSection('products-section')">Mahsulotlarni Ko‘rish</button>
+            </section>
+
+
+            <!-- Mahsulotlar bo'limi -->
+            <section id="products-section" style="display: none;">
+                <div class="filters">
+                    <strong>Kategoriyalar:</strong>
+                    <div id="categories" class="chips"></div>
+                </div>
+                <div id="products" class="products-grid"></div>
+            </section>
+
+            <!-- Ro'yxatdan o'tish bo'limi -->
+            <section id="register-section" style="display: none;">
+                <h3>Ro'yxatdan o'tish</h3>
+                <form id="registerForm">
+                    <label>Email: <input id="reg-email" type="email" required /></label>
+                    <label>Parol: <input id="reg-pass" type="password" required /></label>
+                    <div class="modal-actions">
+                        <button type="submit">Saqlash</button>
+                        <button type="button" id="reg-cancel">Bekor qilish</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <!-- Savatcha modal oynasi -->
+        <div id="cart-modal" class="modal hidden">
+            <div class="modal-content" style="width:520px;">
+                <h3>Savatcha</h3>
+                <div id="cart-items" style="max-height:320px; overflow:auto;"></div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                    <div><strong>Jami: $<span id="cart-total">0</span></strong></div>
+                    <div>
+                        <button id="cart-close">Qaytish</button>
+                        <button id="checkout-btn">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Yetkazib berish modal oynasi -->
+        <div id="shipping-modal" class="modal hidden">
+            <div class="modal-content" style="width:420px;">
+                <h3>Yetkazib berish manzili</h3>
+                <label>To'liq manzil: <input id="ship-address" type="text" placeholder="Misol: Samarqand viloyati, ..." /></label>
+                <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:8px;">
+                    <button id="use-example">Use example address</button>
+                    <button id="ship-cancel">Bekor</button>
+                    <button id="ship-confirm">Buyurtma berish</button>
+                </div>
+                <p style="margin-top:8px; color:#f1c40f; font-size:13px;">
+                    Eslatma: Hozir demo rejim — faqat misol manzilga yetkazamiz.
+                </p>
+            </div>
+        </div>
+
+        <!-- Bildirishnoma elementi -->
+        <div id="notification" class="notification hidden"></div>
+
+        <!-- Pastki qism: Footer -->
+        <footer class="footer">
+            <small>&copy; <span id="year"></span> Ice Cream Store — demo sayt</small>
+        </footer>
+
+        <!-- JavaScript faylini bog'lash -->
+        <script src="java.js"></script>
+    </body>
+</html>

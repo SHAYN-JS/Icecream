@@ -1,0 +1,507 @@
+/* CSS o'zgaruvchilari: Ranglar va soyalar belgilangan */
+:root {
+    --accent: #1f6feb;
+    --muted: #cbd5e1;
+    --card-bg: #111;
+    --page-bg: #000;
+    --shadow: 0 6px 18px rgba(255,255,255,0.03);
+    font-family: 'Inter', system-ui, sans-serif;
+    color-scheme: dark;
+}
+
+/* Umumiy stillar: Hamma elementlarga qo'llaniladi */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--page-bg);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Yuqori panel stillari */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: #111;
+    border-bottom: 1px solid #222;
+    box-shadow: var(--shadow);
+}
+
+/* Brend qismi stillari */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+    background: #222;
+}
+.title {
+    font-weight: 700;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Boshqaruv elementlari stillari */
+.controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+#search-input {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #000;
+    color: #fff;
+    width: 320px;
+}
+button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+button:active { transform: translateY(1px); }
+
+/* Kontent konteyneri stillari */
+.container {
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    margin: 28px auto;
+}
+
+/* Filtrlar va chiplar stillari */
+.filters { margin-bottom: 16px; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.chip {
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #111;
+    border: 1px solid #333;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.chip:hover { background: var(--accent); }
+
+/* Mahsulotlar grid stillari */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+/* Kartochka stillari */
+.card {
+    background: var(--card-bg);
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.card img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; }
+h4 { margin: 0; font-size: 16px; color: #fff; }
+.price { font-weight: 700; color: var(--accent); }
+.meta { font-size: 13px; color: var(--muted); }
+
+/* Footer stillari */
+.footer {
+    margin-top: auto;
+    padding: 14px 0;
+    text-align: center;
+    color: var(--muted);
+    background: #111;
+}
+
+/* Modal oynalar stillari */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.7);
+    z-index: 60;
+}
+.modal.hidden { display: none; }
+.modal-content {
+    background: #111;
+    padding: 18px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 12px 30px rgba(255,255,255,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #fff;
+}
+.modal-content label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+}
+.modal-content input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #000;
+    color: #fff;
+}
+.modal-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+/* Savatcha elementi stillari */
+.cart-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 8px 6px;
+    border-bottom: 1px solid #222;
+}
+.cart-item img {
+    width: 64px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.cart-item .meta {
+    flex: 1;
+    font-size: 13px;
+    color: var(--muted);
+}
+.cart-actions button {
+    margin-left: 6px;
+    padding: 6px 8px;
+    font-size: 13px;
+}
+
+/* Fon rasmi stillari */
+body {
+    background-image: url("https://cdn.dribbble.com/userupload/17282440/file/original-1a62f07da5dce24923faf23106775e4d.jpeg?format=webp&resize=400x300&vertical=center");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Bildirishnoma stillari */
+.notification {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #4caf50;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.notification.hidden { display: none; }
+
+/* Bo'limlar stillari */
+#home, #products-section, #register-section {
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+#register-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+#search-input {
+    padding: 5px;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#search-btn {
+    padding: 5px 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background-color: #0056b3;
+}
+/* Mobil moslashuv stillari: 768px gacha ekranlar uchun */
+
+/* For screens up to 768px (tablets and phones) */
+@media (max-width: 768px) {
+    .topbar {
+        flex-direction: column; /* Stack brand and controls vertically */
+        gap: 12px; /* Add space between them */
+        padding: 10px;
+    }
+
+    .brand {
+        justify-content: center; /* Center the logo and title */
+    }
+
+    .controls {
+        flex-direction: column; /* Stack search and buttons */
+        width: 100%; /* Full width */
+        gap: 8px;
+    }
+
+    #search-input {
+        width: 100%; /* Full width for search input */
+    }
+
+    .container {
+        width: calc(100% - 20px); /* Reduce margins for smaller screens */
+        margin: 20px auto;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr; /* Single column for products */
+        gap: 12px; /* Smaller gap */
+    }
+
+    .card {
+        padding: 10px; /* Slightly smaller cards */
+    }
+
+    .card img {
+        height: 120px; /* Smaller images */
+    }
+
+    .chips {
+        justify-content: center; /* Center category chips */
+    }
+
+    .modal-content {
+        width: 90%; /* Make modals take most of the screen */
+        max-width: 320px; /* Limit max width */
+        padding: 14px;
+    }
+
+    #cart-items {
+        max-height: 200px; /* Shorter cart list on mobile */
+    }
+
+    #home, #products-section, #register-section {
+        padding: 15px; /* Smaller padding */
+    }
+
+    #register-section form {
+        max-width: 100%; /* Full width form */
+    }
+
+    .footer {
+        padding: 10px; /* Smaller footer */
+        font-size: 12px;
+    }
+
+    /* Fix background image for mobile (make it fit better) */
+    body {
+        background-size: contain; /* Or 'cover' if you want it to fill, but 'contain' avoids cropping */
+        background-attachment: scroll; /* Allow scrolling on mobile */
+    }
+}
+
+/* Kichik ekranlar uchun: 480px gacha */
+@media (max-width: 480px) {
+    .brand img {
+        width: 40px; /* Smaller logo */
+        height: 40px;
+    }
+
+    .title {
+        font-size: 18px; /* Smaller title */
+    }
+
+    button {
+        padding: 6px 10px; /* Smaller buttons */
+        font-size: 14px;
+    }
+
+    .card img {
+        height: 100px; /* Even smaller images */
+    }
+
+    .notification {
+        bottom: 10px;
+        right: 10px;
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+
+/* CSS faylining oxiriga qo'shing */
+
+/* Bosh sahifa stillari */
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    min-height: 60vh;
+    margin: 20px 0;
+}
+
+#home h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+#home p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+#explore-btn {
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    background-color: #1f6feb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+
+
+#explore-btn:hover {
+    background-color: #0d5ed9;
+}
+
+/* Mobil moslashuv: 768px gacha */
+@media (max-width: 768px) {
+    #home {
+        padding: 30px 15px;
+        min-height: 50vh;
+    }
+    
+    #home h2 {
+        font-size: 2rem;
+    }
+    
+    #home p {
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* */
+
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    min-height: 70vh;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+#home h2 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+#home p {
+    font-size: 1.5rem;
+    margin-bottom: 2.5rem;
+    max-width: 700px;
+    line-height: 1.7;
+    color: #f0f0f0;
+}
+
+#explore-btn {
+    padding: 15px 30px;
+    font-size: 1.3rem;
+    background-color: #1f6feb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+#explore-btn:hover {
+    background-color: #0d5ed9;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+/* Mobil moslashuv: 768px gacha */
+@media (max-width: 768px) {
+    #home {
+        padding: 40px 15px;
+        min-height: 60vh;
+        margin: 15px;
+    }
+    
+    #home h2 {
+        font-size: 2.2rem;
+    }
+    
+    #home p {
+        font-size: 1.2rem;
+    }
+    
+    #explore-btn {
+        padding: 12px 24px;
+        font-size: 1.1rem;
+    }
+}
